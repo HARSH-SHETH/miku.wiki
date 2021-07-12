@@ -1,7 +1,8 @@
 # Normal Commands
 * `!miku` - Show all normal commands.
 * `!minna` - tag everyone in the group.
-
+* `!miku sfw <category-name>` - fetch image from [waifu.pics](https://waifu.pics/docs) of type sfw and category `<category-name>`
+* `!miku sfw` - show all available cateogories.
 # BotOwner Commands
 ## (This can only be run by person whose whatsapp web account is used to run bot)
 * `!miku block` - Restrict group members access to certain commands(like `!minna`).
