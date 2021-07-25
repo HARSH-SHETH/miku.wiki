@@ -24,14 +24,19 @@
 * For eg: `!miku result 185560` - will print the result of roll no 185560 of NITH.
 
 > **`!miku sticker`** - This command can be used in two ways.   
-1. `!miku sticker` - Attach a media file(image or video) and write `!miku sticker` with it. This will generate a sticker from the attached 
+* `!miku sticker` - Attach a media file(image or video) and write `!miku sticker` with it. This will generate a sticker from the attached 
                      media.
 
-2. `!miku sticker hh:mm:ss` - If you want to generate an animated sticker from a video url, then msg the link and then quote the msg with        
-                              this command and specify the timestamp fromm where you want to generate the sticker.
+* `!miku sticker hh:mm:ss` - If you want to generate an animated sticker from a video url, then msg the link and then quote the msg with 
+                             this command and specify the timestamp fromm where you want to generate the sticker.
 
 
 # BotOwner Commands
 ## (This can only be run by person whose whatsapp web account is used to run bot)
-* `!miku block` - Restrict group members access to certain commands(like `!minna`).
-* `!miku unblock` - Restore group members access to restricted commands.
+> **`!miku block`** - Restrict group members access to certain commands(like `!minna`).
+
+> **`!miku unblock`** - Restore group members access to restricted commands.
+
+> **`!miku blacklist @person`** - Restrict the user from using miku.
+
+> **`!miku whitelist @person`** - Allow user to use miku normally.
